@@ -282,7 +282,7 @@ footer {
 @media(min-width:430px) {
     .logo-placeholder {
     width: 87px;
-    height: 60px;
+    height: 87px;
     border-radius: 50%;
     margin-left: 11px;
 }
